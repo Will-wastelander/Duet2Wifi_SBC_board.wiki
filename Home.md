@@ -58,8 +58,8 @@ Part 3: Obtain firmware
 Part 4: Run bossa
 
 * Be sure Duet board is erased and reset. (see above)
-`~/BOSSA/bin/bossac -e -w -v -b /opt/dsf/sd/sys/Duet2Firmware_SBC.bin`<br>
-This should take about one minute to run. If it hangs, try reset and/or reset erase again on the Duet board.
+<br>`~/BOSSA/bin/bossac -e -w -v -b /opt/dsf/sd/sys/Duet2Firmware_SBC.bin`<br>
+* This should take about one minute to run. If it hangs, try reset and/or reset erase again on the Duet board.
 
 `sudo apt-get install duetsoftwareframework=3.2.0-beta1+1 duetcontrolserver=3.2.0-beta1+1 duetsd=1.0.7 duettools=3.2.0-beta1+1 duetwebserver=3.2.0-beta1 duetwebcontrol=3.2.0-beta1+2 reprapfirmware=3.2.0-beta1+1-1 duetruntime=3.2.0-beta1+1`
 
