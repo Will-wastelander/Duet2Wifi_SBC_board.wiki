@@ -27,6 +27,7 @@ To update via USB (using a Windows host)
 * Remove the ERASE jumper, load Bossa and select the correct COM port. It should identify the device as ATSAM70x20.
 * Check the Erase All, Boot to Flash and Lock boxes
 * Download the latest RRF V3 from here:<br> [https://github.com/Duet3D/RepRapFirmware/releases](https://github.com/Duet3D/RepRapFirmware/releases)
+<The file is now named Duet2Firmware_SBC.bin>
 * Browse to the firmware binary, and select Write.
 * When that completes, select Verify.
 * When that completes successfully, press the Reset button on the Duet 2 to restart the Duet in normal mode.<br>
