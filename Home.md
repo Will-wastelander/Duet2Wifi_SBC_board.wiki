@@ -52,13 +52,12 @@ Part 2: Connect the Duet to the Pi.
 
 Part 3: Obtain firmware
 
-* If the Pi is part of a Duet 2, firmware will be in /opt/dsf/sd/sys/Duet2Firmware_SBC.bin
-* If your Pi is not part of a Duet, obtain firmware from [https://github.com/Duet3D/RepRapFirmware/releases](https://github.com/Duet3D/RepRapFirmware/releases)
+* Obtain firmware from [https://github.com/Duet3D/RepRapFirmware/releases](https://github.com/Duet3D/RepRapFirmware/releases)
 
 Part 4: Run bossa
 
 * Be sure Duet board is erased and reset. (see above)
-<br>`~/BOSSA/bin/bossac -e -w -v -b /opt/dsf/sd/sys/Duet2Firmware_SBC.bin`<br>
+<br>`~/BOSSA/bin/bossac -e -w -v -b \<location saved>\Duet2Firmware_SBC.bin`<br>
 * This should take about one minute to run. If it hangs, try reset and/or reset erase again on the Duet board.
 
 
