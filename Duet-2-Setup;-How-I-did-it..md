@@ -1,5 +1,7 @@
 Welcome to the Duet2Wifi_SBC_board wiki!
 
+When this process is completed, you will no longer have a SD card in the Duet 2 board.
+
 Step 1. **Download and burn duetpi image to SD card.**<br>
 
 You will need at least an 8Gb class 10 SD card.
