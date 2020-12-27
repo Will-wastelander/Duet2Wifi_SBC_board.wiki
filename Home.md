@@ -37,10 +37,10 @@ Windows Bossa settings<br>
 To update via USB (using a Raspberry Pi host)
 Part1: Install bossa on the Pi with these commands:
 
-`sudo apt update && sudo apt install -y libwxgtk3.0-dev libreadline-dev`
-`git clone https://github.com/shumatech/BOSSA`
-`cd BOSSA`
-`make`
+`sudo apt update && sudo apt install -y libwxgtk3.0-dev libreadline-dev`<br>
+`git clone https://github.com/shumatech/BOSSA`<br>
+`cd BOSSA`<br>
+`make`<br>
 
 Part 3: Connect the Duet to the Pi.
 
