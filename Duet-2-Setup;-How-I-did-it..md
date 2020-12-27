@@ -31,7 +31,7 @@ To update via USB (using a Windows host)
 * When that completes, select Verify.
 * When that completes successfully, press the Reset button on the Duet 2 to restart the Duet in normal mode.<br>
 
-Windows Bossa settings<br>
+Bossa settings<br>
 ![](https://media.discordapp.net/attachments/771380311400513556/790581970102124564/unknown.png)
 
 To update via USB (using a Raspberry Pi host)
