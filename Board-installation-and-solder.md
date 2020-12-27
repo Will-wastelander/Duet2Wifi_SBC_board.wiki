@@ -1,3 +1,5 @@
+****WARNING** Once this board is installed, wifi will be disabled.**
+
 Basic info on how to install the board.
 
 This is the tape jig that I setup for soldering.
