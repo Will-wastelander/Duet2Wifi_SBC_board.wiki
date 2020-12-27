@@ -42,7 +42,7 @@ Part1: Install bossa on the Pi with these commands:
 `cd BOSSA`
 `make`
 
-Part 2: Connect the Duet to the Pi.
+Part 3: Connect the Duet to the Pi.
 
 * Use a data capable USB cable from any port on the Pi to the Duet.
 * It is OK to power the Duet from only the USB (which implies the Pi has its own power)
@@ -50,11 +50,11 @@ Part 2: Connect the Duet to the Pi.
 * Do one or the other; do not power both ways.
 * If the Pi is part of a Duet 2 with dupont cables, it is OK to leave this attached.
 
-Part 3: Obtain firmware
+Part 4: Obtain firmware
 
 * Obtain firmware from [https://github.com/Duet3D/RepRapFirmware/releases](https://github.com/Duet3D/RepRapFirmware/releases)
 
-Part 4: Run bossa
+Part 5: Run bossa
 
 * Be sure Duet board is erased and reset. (see above)
 <br>`~/BOSSA/bin/bossac -e -w -v -b \<location saved>\Duet2Firmware_SBC.bin`<br>
